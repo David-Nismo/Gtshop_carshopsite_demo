@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10110f">
+  <meta name="description" content="MODLAB KZ — собери концепт своего автомобиля, подбери детали и оцени бюджет проекта.">
+  <title>MODLAB KZ — Build your vision</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="modlab.css">
+  <script src="modlab.js" defer></script>
+</head>
+<body>
+  <div class="topline">
+    <span class="topline-dot"></span>
+    <span>MODLAB KZ</span>
+    <span class="topline-divider">/</span>
+    <span class="topline-muted">THE AUTOMOTIVE CUSTOM CULTURE PLATFORM</span>
+    <span class="topline-right">ALMATY · KAZAKHSTAN <b>↗</b></span>
+  </div>
+
+  <header class="header">
+    <a class="brand" href="#top" aria-label="MODLAB — на главную">
+      <span class="brand-symbol">M<span>/</span>L</span>
+      <span class="brand-name">MOD<span>LAB</span><small>KAZAKHSTAN</small></span>
+    </a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#studio">Конфигуратор</a>
+      <a href="#market">Детали</a>
+      <a href="#network">Мастерские</a>
+      <a href="#about">О платформе</a>
+    </nav>
+    <a class="header-cta" href="#studio">СОБРАТЬ ПРОЕКТ <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="top">
+    <section class="hero shell">
+      <div class="hero-copy">
+        <div class="eyebrow"><span>01</span> YOUR BUILD STARTS HERE</div>
+        <h1>НЕ ПРОСТО<br>АВТОМОБИЛЬ.<br><em>ТВОЙ</em> ПРОЕКТ.</h1>
+        <p class="hero-lead">Подбирай стиль, собирай сетап из деталей и планируй бюджет в одном месте. От первой идеи до готового автомобиля.</p>
+        <div class="hero-actions">
+          <a class="button button-acid" href="#studio">ОТКРЫТЬ КОНФИГУРАТОР <span>↗</span></a>
+          <a class="button button-ghost" href="#market">СМОТРЕТЬ ДЕТАЛИ</a>
+        </div>
+        <div class="hero-foot">
+          <div><strong>01<span>/</span>04</strong><small>DESIGN YOUR BUILD</small></div>
+          <div class="hero-foot-line"></div>
+          <small>MADE FOR CAR CULTURE IN KZ</small>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-image-grid"></div>
+        <div class="hero-stamp">ML<span>—</span>001</div>
+        <img src="../assets/chaser-vertex.webp" alt="Toyota Chaser в стиле street build" fetchpriority="high">
+        <div class="hero-image-caption">
+          <span>FEATURED BUILD / 001</span>
+          <strong>STREET SPEC</strong>
+          <small>JDM · SEDAN · RWD</small>
+        </div>
+        <div class="hero-vertical">BUILT DIFFERENT. BUILT BY YOU.</div>
+      </div>
+      <div class="hero-scroll"><span></span> SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="ticker" aria-label="Возможности платформы">
+      <div>DESIGN YOUR BUILD <b>✳</b> FIND YOUR PARTS <b>✳</b> PLAN YOUR BUDGET <b>✳</b> CONNECT WITH WORKSHOPS <b>✳</b> DESIGN YOUR BUILD <b>✳</b> FIND YOUR PARTS <b>✳</b></div>
+    </section>
+
+    <section class="studio-section shell" id="studio">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span>02</span> BUILD CONFIGURATOR</div><h2>СОБЕРИ СВОЙ<br><em>СЕТАП.</em></h2></div>
+        <p>Выбери автомобиль и основные направления тюнинга.<br>Смета обновляется автоматически.</p>
+      </div>
+
+      <div class="studio-grid">
+        <div class="config-panel">
+          <div class="panel-top"><span>PROJECT BUILDER</span><span class="live-dot">● LIVE PREVIEW</span></div>
+
+          <label class="field-label" for="carSelect"><span>01 / АВТОМОБИЛЬ</span><span>BASE PLATFORM</span></label>
+          <select class="field-select" id="carSelect">
+            <option value="Toyota Chaser JZX100">Toyota Chaser JZX100</option>
+            <option value="Nissan Silvia S15">Nissan Silvia S15</option>
+            <option value="Toyota Mark II JZX100">Toyota Mark II JZX100</option>
+            <option value="Hyundai Elantra N">Hyundai Elantra N</option>
+            <option value="Lexus IS250 XE20">Lexus IS250 XE20</option>
+          </select>
+
+          <div class="field-label"><span>02 / ПОСАДКА</span><span>RIDE HEIGHT</span></div>
+          <div class="segmented" id="stanceOptions">
+            <button type="button" class="segment active" data-value="stock">STOCK</button>
+            <button type="button" class="segment" data-value="street">STREET −30</button>
+            <button type="button" class="segment" data-value="low">LOW −55</button>
+          </div>
+
+          <label class="field-label" for="wheelSelect"><span>03 / КОЛЁСА</span><span>WHEEL SETUP</span></label>
+          <select class="field-select" id="wheelSelect">
+            <option value="street">Street alloy — 280 000 ₸</option>
+            <option value="aero">Aero multi-spoke — 360 000 ₸</option>
+            <option value="forged">Forged performance — 690 000 ₸</option>
+          </select>
+
+          <label class="field-label" for="bodySelect"><span>04 / ОБВЕС</span><span>BODY STYLE</span></label>
+          <select class="field-select" id="bodySelect">
+            <option value="none">Без обвеса — 0 ₸</option>
+            <option value="oem">OEM+ комплект — 320 000 ₸</option>
+            <option value="wide">Widebody kit — 780 000 ₸</option>
+          </select>
+
+          <label class="field-label" for="exhaustSelect"><span>05 / ВЫХЛОП</span><span>EXHAUST</span></label>
+          <select class="field-select" id="exhaustSelect">
+            <option value="stock">Stock — 0 ₸</option>
+            <option value="catback">Cat-back — 280 000 ₸</option>
+            <option value="valved">Valved system — 490 000 ₸</option>
+          </select>
+
+          <div class="field-label"><span>06 / ЦВЕТ ПРОЕКТА</span><span>VISUAL DIRECTION</span></div>
+          <div class="swatches" id="colorOptions" aria-label="Цвет проекта">
+            <button type="button" class="swatch active" data-color="Graphite" style="--swatch:#73777a" aria-label="Graphite"></button>
+            <button type="button" class="swatch" data-color="Signal red" style="--swatch:#c63b32" aria-label="Signal red"></button>
+            <button type="button" class="swatch" data-color="Deep blue" style="--swatch:#315d92" aria-label="Deep blue"></button>
+            <button type="button" class="swatch" data-color="Pearl white" style="--swatch:#e6e3d9" aria-label="Pearl white"></button>
+            <span class="swatch-name" id="colorName">GRAPHITE</span>
+          </div>
+
+          <div class="estimate-box">
+            <div><span>ESTIMATED PARTS BUDGET</span><small>Ориентировочная стоимость выбранных опций</small></div>
+            <strong id="estimate">280 000 <i>₸</i></strong>
+          </div>
+          <div class="config-actions">
+            <button class="button button-acid full" id="saveBuild" type="button">СОХРАНИТЬ ПРОЕКТ <span>↗</span></button>
+            <button class="button button-ghost" id="copyBuild" type="button">КОПИРОВАТЬ СПЕЦИФИКАЦИЮ</button>
+          </div>
+          <p class="fine-print">Это демонстрационная смета, а не коммерческое предложение. Совместимость деталей, наличие и стоимость нужно подтвердить перед покупкой.</p>
+        </div>
+
+        <div class="preview-panel">
+          <div class="preview-top"><span>LIVE CONCEPT / <b id="previewIndex">001</b></span><span class="preview-state"><i></i> YOUR CONFIGURATION</span></div>
+          <div class="preview-stage" id="previewStage">
+            <div class="stage-grid"></div>
+            <div class="stage-glow"></div>
+            <div class="stage-crosshair crosshair-a"></div><div class="stage-crosshair crosshair-b"></div>
+            <img id="previewCar" src="../assets/chaser-vertex.webp" alt="Предпросмотр выбранного автомобиля">
+            <div class="preview-watermark">MODLAB<span>®</span></div>
+            <div class="stage-label"><small>SELECTED PLATFORM</small><strong id="previewCarName">TOYOTA CHASER JZX100</strong><span id="previewMeta">GRAPHITE / STOCK HEIGHT</span></div>
+          </div>
+          <div class="preview-bottom">
+            <div><small>BUILD STATUS</small><strong><span class="status-dot"></span> CONFIGURABLE CONCEPT</strong></div>
+            <div><small>OPTIONS SELECTED</small><strong id="optionCount">1 ITEM</strong></div>
+          </div>
+          <div class="preview-note"><span>ⓘ</span> Визуализация концептуальная: выбор параметров меняет спецификацию и смету, но не создаёт точную 3D-модель автомобиля.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="market-section" id="market">
+      <div class="shell">
+        <div class="section-heading">
+          <div><div class="eyebrow"><span>03</span> PARTS MARKETPLACE</div><h2>ДЕТАЛИ ДЛЯ<br><em>ТВОЕГО СТИЛЯ.</em></h2></div>
+          <a class="text-arrow" href="#studio">СОБРАТЬ СЕТАП <span>↗</span></a>
+        </div>
+        <div class="market-grid">
+          <article class="part-card part-featured">
+            <div class="part-image"><img src="../assets/work-emotion-disk.webp" alt="Литой диск в спортивном стиле" loading="lazy"><span class="part-tag">WHEELS / 01</span></div>
+            <div class="part-info"><div><h3>STREET WHEEL SET</h3><p>Колёса · визуальный стиль</p></div><button type="button" class="add-part" data-target="wheelSelect" data-value="street" aria-label="Выбрать Street wheels">↗</button></div>
+            <div class="part-foot"><strong>ОТ 280 000 ₸</strong><span>ДОБАВИТЬ В СБОРКУ</span></div>
+          </article>
+          <article class="part-card">
+            <div class="part-image"><img src="../assets/wald-chaser-kit.webp" alt="Аэродинамический обвес для Chaser" loading="lazy"><span class="part-tag">AERO / 02</span></div>
+            <div class="part-info"><div><h3>AERO BODY KIT</h3><p>Экстерьер · OEM+</p></div><button type="button" class="add-part" data-target="bodySelect" data-value="oem" aria-label="Выбрать OEM plus обвес">↗</button></div>
+            <div class="part-foot"><strong>ОТ 320 000 ₸</strong><span>ДОБАВИТЬ В СБОРКУ</span></div>
+          </article>
+          <article class="part-card">
+            <div class="part-image"><img src="../assets/exhaust-tip.webp" alt="Насадка выхлопной системы" loading="lazy"><span class="part-tag">EXHAUST / 03</span></div>
+            <div class="part-info"><div><h3>EXHAUST SYSTEM</h3><p>Выхлоп · звук и стиль</p></div><button type="button" class="add-part" data-target="exhaustSelect" data-value="catback" aria-label="Выбрать cat-back выхлоп">↗</button></div>
+            <div class="part-foot"><strong>ОТ 280 000 ₸</strong><span>ДОБАВИТЬ В СБОРКУ</span></div>
+          </article>
+          <article class="part-card">
+            <div class="part-image"><img src="../assets/greddy-boost-gauge.webp" alt="Спортивный дополнительный прибор" loading="lazy"><span class="part-tag">INTERIOR / 04</span></div>
+            <div class="part-info"><div><h3>COCKPIT DETAILS</h3><p>Интерьер · приборы</p></div><a class="add-part disabled-link" href="#network" aria-label="Посмотреть направление">↗</a></div>
+            <div class="part-foot"><strong>СКОРО В КАТАЛОГЕ</strong><span>НАПРАВЛЕНИЕ КАТАЛОГА</span></div>
+          </article>
+        </div>
+        <div class="market-disclaimer">Изображения и цены в этом разделе — демонстрационные материалы прототипа, не подтверждённые товарные предложения.</div>
+      </div>
+    </section>
+
+    <section class="network-section shell" id="network">
+      <div class="network-copy">
+        <div class="eyebrow"><span>04</span> LOCAL WORKSHOP NETWORK</div>
+        <h2>ИДЕЯ ЕСТЬ.<br><em>КТО СОБЕРЁТ?</em></h2>
+        <p>MODLAB задуман как связующее звено между владельцами автомобилей, магазинами запчастей и тюнинг-мастерскими Казахстана.</p>
+        <a class="button button-acid" href="#partner">СТАТЬ ПАРТНЁРОМ <span>↗</span></a>
+      </div>
+      <div class="network-visual">
+        <div class="network-orbit orbit-one"></div><div class="network-orbit orbit-two"></div>
+        <div class="network-core">ML<span>+</span></div>
+        <div class="network-node node-top"><b>01</b><span>ВЛАДЕЛЕЦ</span></div>
+        <div class="network-node node-right"><b>02</b><span>МАГАЗИН</span></div>
+        <div class="network-node node-bottom"><b>03</b><span>МАСТЕРСКАЯ</span></div>
+        <div class="network-caption">ONE BUILD<br>CONNECTED</div>
+      </div>
+    </section>
+
+    <section class="partner-section shell" id="partner">
+      <div class="partner-card">
+        <div><div class="eyebrow"><span>05</span> FOR BUSINESS</div><h2>ТВОЯ МАСТЕРСКАЯ.<br><em>БОЛЬШЕ ПРОЕКТОВ.</em></h2><p>Платформа для заявок, витрины услуг и привлечения клиентов, которые уже знают, что хотят построить.</p></div>
+        <div class="partner-side"><div class="partner-stat"><strong>01</strong><span>Профиль мастерской</span></div><div class="partner-stat"><strong>02</strong><span>Витрина услуг и работ</span></div><div class="partner-stat"><strong>03</strong><span>Заявки от владельцев</span></div><button class="button button-ghost full" id="partnerInterest" type="button">ОСТАВИТЬ ИНТЕРЕС <span>↗</span></button><small>Партнёрские инструменты пока находятся в разработке.</small></div>
+      </div>
+    </section>
+
+    <section class="about-section shell" id="about">
+      <div class="eyebrow"><span>06</span> WHY MODLAB</div>
+      <div class="about-grid">
+        <h2>ОТ РАЗРОЗНЕННЫХ<br>ВКЛАДОК — К <em>ОДНОМУ<br>ПОНЯТНОМУ ПРОЕКТУ.</em></h2>
+        <div class="about-points">
+          <div><b>01</b><span><strong>ПРОЕКТ В ОДНОМ МЕСТЕ</strong><small>Автомобиль, детали и выбранная конфигурация.</small></span></div>
+          <div><b>02</b><span><strong>ПРОЗРАЧНЫЙ БЮДЖЕТ</strong><small>Ориентир по затратам до обращения в мастерскую.</small></span></div>
+          <div><b>03</b><span><strong>ЛОКАЛЬНОЕ СООБЩЕСТВО</strong><small>Связь с магазинами и специалистами Казахстана.</small></span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main shell">
+      <a class="brand footer-brand" href="#top"><span class="brand-symbol">M<span>/</span>L</span><span class="brand-name">MOD<span>LAB</span><small>KAZAKHSTAN</small></span></a>
+      <p>BUILD YOUR VISION.<br>FIND YOUR PEOPLE.</p>
+      <a href="#top" class="back-top">BACK TO TOP ↑</a>
+    </div>
+    <div class="footer-bottom shell"><span>© 2026 MODLAB KZ · CONCEPT PROTOTYPE</span><span>BUILT AROUND CAR CULTURE <b>✳</b></span></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
